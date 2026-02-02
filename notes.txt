@@ -1,1 +1,2 @@
-learning the git step by step
+Git restart. Clean history.
+
